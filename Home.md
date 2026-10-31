@@ -32,21 +32,4 @@ El servicio (API REST de reservas con Spring Boot y PostgreSQL) ya venía hecho.
 | [Cadena de suministro y desempeño](Cadena-de-suministro-y-desempeno) | Firma de la imagen, SBOM y métricas DORA |
 | [Reflexión final](Reflexion-final) | Las seis preguntas del taller, conectadas con mi proyecto del curso |
 
-## Resumen en una mirada
 
-| Requisito del taller | Estado | Dónde está la evidencia |
-|---|---|---|
-| `mvn -B verify` en verde | ✅ | [Arquitectura verificada](Arquitectura-verificada) |
-| `docker compose up` sano (API + PostgreSQL) | ✅ | [Arquitectura verificada](Arquitectura-verificada) |
-| CI con 5 jobs y `main` protegida | ✅ | [El pipeline](El-pipeline) |
-| 4 controles de seguridad y PRs bloqueados (SCA, secretos, SAST + ArchUnit) | ✅ | [Controles de seguridad](Controles-de-seguridad) |
-| Dependabot activo | ✅ | [Controles de seguridad](Controles-de-seguridad) |
-| Imagen en GHCR con versión y `sha-…` | ✅ | [Despliegue](Despliegue) |
-| Runner autohospedado y CD en verde | ✅ | [Despliegue](Despliegue) |
-| Tag `v1.1.0` publicado y desplegado | ✅ | [Despliegue](Despliegue) |
-| Reversión automática y manual | ✅ | [Reversión](Reversion) |
-| Firma de la imagen y métricas DORA (opcional) | ✅ | [Cadena de suministro y desempeño](Cadena-de-suministro-y-desempeno) |
-
-## Una nota honesta sobre las capturas
-
-Las capturas salen de mi máquina (Ubuntu en WSL con Docker Desktop) y de la interfaz de GitHub. En ninguna se muestran valores de secretos: GitHub no permite volver a leerlos y en los logs aparecen como `***`. Los PRs de demostración de los ejercicios 1 a 4 (#6 a #9) quedaron **cerrados sin fusionar**, como pide el enunciado. El del ejercicio 5 (#10) sí llegó a `main` a propósito, porque ese problema solo se detecta después del despliegue; luego lo deshice con el PR #11.
